@@ -27,4 +27,4 @@ jobs:
           build-args: |
             LANGFUSE_GIT_REF=v2
             NEXT_PUBLIC_BASE_PATH=/langfuse
-          tags: ghcr.io/matecube/mc_langfuse:latest
+          tags: ghcr.io/stanislavvovk/mc_langfuse:latest
